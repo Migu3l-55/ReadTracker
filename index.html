@@ -13,7 +13,7 @@
         <hr style="width: 200px;">
     </header>
     <main>
-        <div id="escolher-funcao">
+        <div id="escolher-funcao" style="display: block;">
             <h2>Diga o que quer saber:</h2>
             <div>
                 <button type="button">
@@ -27,7 +27,7 @@
             </div>
         </div>
 
-        <fieldset style="border-radius: 8px;" id="fieldset-paginas-por-dia">
+        <fieldset style="border-radius: 8px; display: none;" id="fieldset-paginas-por-dia">
             <button type="button">X</button>
             <h2>Quantas páginas ler por dia?</h2>
             <p>diga a quantidade total de páginas que faltam pra terminar o livro e a quantidade de dias para acabar. 
@@ -44,7 +44,7 @@
             <button type="button" class="botao-calcular">Calcular</button>
         </fieldset>
 
-        <fieldset style="border-radius: 8px;" id="fieldset-quantos-dias">
+        <fieldset style="border-radius: 8px; display: none;" id="fieldset-quantos-dias">
             <button type="button">X</button>
             <h2>Quantos dias se eu ler x páginas por dias?</h2>
             <p>diga a quantidade total de páginas que faltam pra terminar o livro e a quantidade de páginas que voce está disposto a ler por dia até acabar o livro. 
@@ -60,7 +60,7 @@
             <br>
             <button type="button" class="botao-calcular">Calcular</button>
         </fieldset>
-        <fieldset>
+        <fieldset style="display: none;">
             <label for="resultado">Resultado:</label><br>
             <textarea name="resultado" id="resultado" readonly></textarea>
         </fieldset>

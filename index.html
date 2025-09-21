@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ReadTracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1 id="nome-site">📚📅ReadTracker</h1>
+        <p id="slogan">quantas páginas ler por dia para terminar <i><b>aquele livro</b></i> na data ideal!</p>
+        <hr style="width: 200px;">
+    </header>
+    <main>
+        <div id="escolher-funcao">
+            <h2>Diga o que quer saber:</h2>
+            <div>
+                <button type="button">
+                    <h2>Quantas páginas ler por dia até acabar a leitura?</h2>
+                    <p>"Quero ler um certo livro em X dias.<br> Busco saber quantas páginas por dia eu devo ler."</p>
+                </button>
+                <button type="button">
+                    <h2>Quando acabarei se eu ler X páginas por dias?</h2>
+                    <p>"Quero saber quando acaberei a minha <br> leitura se eu ler X páginas por dia até acabar."</p>
+                </button>
+            </div>
+        </div>
+
+        <fieldset style="border-radius: 8px;" id="fieldset-paginas-por-dia">
+            <button type="button">X</button>
+            <h2>Quantas páginas ler por dia?</h2>
+            <p>diga a quantidade total de páginas que faltam pra terminar o livro e a quantidade de dias para acabar. 
+                <br>
+            <br>
+            [<span style="color: red;">EX:</span> livro de 30 páginas para ler em 3 dias (hoje, amanhá e depois de amanhã) = 10 páginas por dia]</p>
+            <hr>
+            <label for="input-n-paginas">Quantidade de Páginas:</label><br>
+            <input type="number" name="input-n-paginas" id="input-n-paginas"><br>
+            <br>
+            <label for="input-n-dias">Você planeja ler o livro em quantos dias?</label><br>
+            <input type="number" name="input-n-dias" id="input-n-dias"><br>
+            <br>
+            <button type="button" class="botao-calcular">Calcular</button>
+        </fieldset>
+
+        <fieldset style="border-radius: 8px;" id="fieldset-quantos-dias">
+            <button type="button">X</button>
+            <h2>Quantos dias se eu ler x páginas por dias?</h2>
+            <p>diga a quantidade total de páginas que faltam pra terminar o livro e a quantidade de páginas que voce está disposto a ler por dia até acabar o livro. 
+            <br>
+            <br>
+            [<span style="color: red;">EX:</span> livro de 30 páginas para ler 3 páginas por dia até acabar = terminará de ler em 10 dias]</p>
+            <hr>
+            <label for="input-n-paginas">Quantidade de Páginas:</label><br>
+            <input type="number" name="input-n-paginas" id="input-n-paginas"><br>
+            <br>
+            <label for="input-n-dias">Quantas páginas serão lidas cada dia?</label><br>
+            <input type="number" name="input-n-dias" id="input-n-dias"><br>
+            <br>
+            <button type="button" class="botao-calcular">Calcular</button>
+        </fieldset>
+        <fieldset>
+            <label for="resultado">Resultado:</label><br>
+            <textarea name="resultado" id="resultado" readonly></textarea>
+        </fieldset>
+    </main>
+</body>
+</html>

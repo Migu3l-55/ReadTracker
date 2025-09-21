@@ -1,0 +1,116 @@
+body {
+    margin: 0;
+    background-color: whitesmoke;
+}
+
+header {
+    position: fixed;
+    top: 0;
+    width: 100vw;
+    height: calc(fit-content);
+    background-color:white;
+    color: black;
+    padding-top: 8px;
+    padding-bottom: 10px;
+    font-family: 'Trebuchet MS', sans-serif;
+    box-shadow: 0 0 10px lightgray;
+}
+
+#nome-site, #slogan {
+    margin: 0;
+}
+
+#nome-site {
+    display: block;
+    width: fit-content;
+    margin: auto;
+    font-size: 36px;
+}
+
+#slogan {
+    display: block;
+    width: fit-content;
+    margin: auto;
+}
+
+main {
+    width: 70vw; 
+    height: fit-content;
+    background-color: white;
+    display: block;
+    margin: auto;
+    margin-top: 116px;
+    margin-bottom: 30px;
+    border-radius: 18px;
+    padding: 10px;
+    box-shadow: inset 0px 0px 10px lightgrey;
+}
+
+#escolher-funcao {
+    display: block;
+    padding: 10px;
+    padding-top: 0;
+    background-color: white;
+}
+#escolher-funcao * {
+    display: block;
+    width: 100%;
+}
+#escolher-funcao div {
+    padding-top: 8px;
+}
+#escolher-funcao > h2 {
+    font-size: 30px;
+}
+#escolher-funcao div button {
+    padding: 12px;
+    padding-bottom: 0;
+    border-radius: 8px;
+    border: 1px solid lightgrey;
+    box-shadow: inset -3px -3px 10px lightgrey;
+}
+#escolher-funcao div button:hover {
+    color: orangered;
+}
+#escolher-funcao div button:active {
+    background-color: lightgray;
+    box-shadow: inset 0 0 10px grey;
+    color: red;
+}
+
+#fieldset-paginas-por-dia, #fieldset-quantos-dias {
+    height: fit-content;
+}
+
+#escolher-funcao h2, #fieldset-paginas-por-dia h2, #fieldset-quantos-dias h2 {
+    display: block;
+    width: fit-content;
+    margin: auto;
+}
+
+.botao-calcular {
+    width: 100%;
+}
+
+#resultado {
+    width: 99%;
+    height: 60px;
+    resize: none;
+}
+
+@media (max-width: 600px) {
+    header > #slogan {
+        display: none;
+    }
+
+    main {
+        width: 87vw;
+        margin-top: 92px;
+    }
+}
+
+@media (max-width: 370px) {
+    #escolher-funcao > h2 {
+        font-size: 22px;
+    }
+}

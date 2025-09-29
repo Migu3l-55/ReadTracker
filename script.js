@@ -87,14 +87,14 @@ function calcularPaginasPorDia() {
             if (quantasLerNoUltimoDia > 0 ) {
                 resultado += ` Ler ${quantPagsDiasIniciais} (páginas) durante os primeiros ${quantidadeDeDiasIniciais} dias, ${quantPagsDiasFinais} (páginas) durante mais ${quantidadeDeDiasFinais-1} dias e ler ${quantasLerNoUltimoDia} (páginas) no ultimo dia.`;
             } else {
-                alert("hii");
+                //alert("hii");
                 //input quantPags = 400, quantDias = 30.
                 //output atual: 16*10, 13*19, -7. (a soma é ok, mas não tem como alguém ler -7 páginas)
                 //let quantPagsCalculo = (quantPagsDiasIniciais*quantidadeDeDiasIniciais + quantPagsDiasFinais*(quantidadeDeDiasFinais-1) + quantasLerNoUltimoDia); //400
                 
 
                 let qPagsMenosPagsUltimoDia = (quantPagsDiasIniciais*quantidadeDeDiasIniciais + quantPagsDiasFinais*(quantidadeDeDiasFinais-1));
-                alert(qPagsMenosPagsUltimoDia)
+                //alert(qPagsMenosPagsUltimoDia)
                 if (qPagsMenosPagsUltimoDia > quant_paginas) {
                     let cont = 0;
                     while (qPagsMenosPagsUltimoDia > quant_paginas) {

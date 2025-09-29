@@ -87,7 +87,7 @@ function calcularPaginasPorDia() {
         } else {
             resultado += ` Ler ${quantPagsDiasIniciais} (páginas) durante os primeiros ${quantidadeDeDiasIniciais} dias e depois ler ${quantPagsDiasFinais} (páginas) durante os ultimos ${quantidadeDeDiasFinais} dias.`;
         }
-        alert(quant_paginas_lidas + " " + quant_paginas)
+        //alert(quant_paginas_lidas + " " + quant_paginas)
     }
     escreverNoFieldsetResultado(resultado);
 }
